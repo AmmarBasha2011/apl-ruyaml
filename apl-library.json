@@ -1,20 +1,20 @@
 {
-  "name": "ruyaml",
-  "package": "ruyaml",
-  "version": "1.0.0",
-  "title": "مكتبة ruyaml — مكتبة ruyaml للغة APL للغة APL",
-  "description": "مكتبة ruyaml للغة APL. كلمات عربية للغة APL تلف حزمة ruyaml.",
-  "entry": "ruyaml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ruyaml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ruyaml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ruyaml"
+ "name": "ruyaml",
+ "package": "ruyaml",
+ "version": "1.0.0",
+ "title": "مكتبة ruyaml للغة APL",
+ "description": "مكتبة ruyaml للغة APL. كلمات عربية للغة APL تلف حزمة ruyaml.",
+ "entry": "ruyaml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ruyaml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ruyaml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ruyaml"
 }
