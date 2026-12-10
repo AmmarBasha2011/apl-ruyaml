@@ -3,7 +3,7 @@
  "package": "ruyaml",
  "version": "1.0.0",
  "title": "مكتبة ruyaml للغة APL",
- "description": "مكتبة ruyaml للغة APL. كلمات عربية للغة APL تلف حزمة ruyaml.",
+ "description": "تحليل YAML مع الحفاظ على التعليقات بأسماء عربية: المراسي والتحويل.",
  "entry": "ruyaml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
